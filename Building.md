@@ -1,0 +1,25 @@
+### Requirements ###
+* [SDL2](https://www.libsdl.org/download-2.0.php)
+* Linux requires Freetype
+* Linux requires GTK3 (if you want open dialog)
+
+### Building on Linux
+* Built binaries placed in ```_release``` or ```_debug``` directories
+* Build release version using Makefile  
+```make```
+* Build debug with address sanitizer and open dialog disabled  
+```USE_GTK3=0 ASAN=0 CFG=debug make```
+* Build release using cmake  
+```mkdir build && cd build && cmake -DCMAKE_BUILD_TYPE=Release .. && make```
+* Build debug using cmake  
+```mkdir build && cd build && cmake -DCMAKE_BUILD_TYPE=Debug .. && make```
+
+### Building on Windows
+* Building with SDL 2.0.5 and no freetype using [jom](https://wiki.qt.io/Jom) and [cmake](https://cmake.org/download/)
+```
+set SDL2DIR=c:\dev\SDL2-2.0.5
+mkdir build
+cd build
+cmake -G "NMake Makefiles JOM" -DCMAKE_BUILD_TYPE=RelWithDebInfo -DUSE_FREETYPE=False ..
+jom
+```
