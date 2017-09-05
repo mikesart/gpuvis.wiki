@@ -20,18 +20,18 @@
 * Clicking "Clear Filter" will clear the event filter.
 * Hover the mouse over the "Event Filter" text input to see a tooltip with more filter options and examples.
 
-```
-* Click, hold, move to drag around the Events Graph
-* Hit the z key to zoom to 3ms wherever the mouse is, and hit z again to zoom back out.
-   - for example, if you have the graph Length set to 60ms, you can zoom into a specific area at 3ms and then zoom back out to the 60ms view by hitting z twice.
-
-* Hover over events in the graph or event list to see all kinds of information.
-* Right clicking on the graph should show you a ton of options.
-    - You can save specific views, set markers, toggle graph to take entire window, show/hide vblank markers, move rows around, hide rows or tgid/processes, etc.
-* Right clicking on the Event List has several options as well.
+#### Graph tips
+* Click mouse, hold, move to drag around the Events Graph
+* Hit the z key to zoom to 3ms the time the mouse is hovering, and hit z again to zoom back out
+* for example, if you have the graph Length set to 60ms, you can zoom into a specific area at 3ms and then zoom back out to the 60ms view by hitting z twice
+* Hover over events in the graph or event list to see graph and event details in tooltip
+* Right clicking on the graph brings up lots of options:
+  * You can save specific views, set markers, toggle graph to entire window, show/hide vblank markers, move rows around, hide rows or tgid/processes, etc
+* Right clicking on the Event List also has several options
 
 There are four fairly advanced features which are pretty powerful but might take a little bit to understand.
 
+```
 1. You can create new rows using filters. Right click on graph, choose "Add New Graph Row...".
     - Make sure you've cleared any Event Filters you've got and do this:
     - In Row Name, type vblanks and in Row Filter type "$name = drm_vblank_event && $crtc = 1
