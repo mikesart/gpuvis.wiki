@@ -5,7 +5,7 @@ Gpuvis normally displays two panes: graph and the events list. On the graph, you
 Right clicking on the graph, graph event, graph rows, and rows in the event list brings up several options to set markers, save locations, show/move/hide/add graph rows, hide vblank events, filter events based on event values.
 
 ![gpuvis](https://github.com/mikesart/gpuvis/blob/master/images/gpuvis.jpg)
-[gpuvis](https://github.com/mikesart/gpuvis/blob/master/images/gpuvis.jpg)
+https://raw.githubusercontent.com/mikesart/gpuvis/master/images/gpuvis.jpg
 
 If you are running Linux kernel v4.12+ and capture these amdgpu events:
 ```
