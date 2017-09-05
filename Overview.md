@@ -12,7 +12,7 @@ If you are running Linux kernel v4.12+ and capture these amdgpu events:
 "amdgpu:amdgpu_sched_run_job"
 "*fence:*fence_signaled"
 ```
-Gpuvis will show you "SW queue", "HW queue", and "HW execution" durations in the gfx timeline.
+Gpuvis will show you stacked "SW queue", "HW queue", and "HW execution" start times and durations in the gfx timeline.
 
 [[/images/gpuvis_gfx.jpg]]
 
