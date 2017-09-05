@@ -1,18 +1,26 @@
+#### Start gpuvis with sample trace file
+```gpuvis traces/amdgpu_trace.zip```
+
+#### Trace information
+* Click ```Options``` menu and select ```Info for 'amdgpu.dat'```
+* Graph Row Info shows graph rows and number of events
+* Also shows tgids / processes and how many threads were captured
+* Event Info shows count of each event captured
+* CPU Info is general information about the trace capture and machine
+
+#### Change colors for specific events
+* Click ```Options``` menu and select ```Color Configuration```
+* ```GpuVis Colors```: Graph, vblank, marker, frame marker, etc colors
+* ```ImGui Colors```: General imgui window, button, background, etc colors
+* ```Event Colors```: Events in graph (ie dma_fence_signaled) colors
+    * Click on "dma_fence_signaled", select something like red, and those events will now be red in the graph
+
+#### Event filters
+* An easy way to see specific events is to type ```$name = dma_fence_signaled``` in the "Event Filter" field in the Event List, then hit enter. The Event List will only show ```dma_fence_signaled events``` and when you double click on them the graph view will move to show the selected event.
+* Clicking "Clear Filter" will clear the event filter.
+* Hover the mouse over the "Event Filter" text input to see a tooltip with more filter options and examples.
+
 ```
-* Click on Options menu and select "Info for 'amdgpu.dat'".
-    - Graph Row Info will show you the graph rows and how many events they have. It also shows you the tgids or processes and how many threads were captured.
-    - Event Info shows you which how many of each events were captured
-    - CPU Info is general information about the trace capture and machine
-
-* Options / Color Configuration allows you to change colors for specific events.
-    - Bring it up, click on "dma_fence_signaled", select something like red, and those events will now be red in the graph
-
-* An easy way to see specific events is to type this in the "Event Filter" field in the Event List:
-    $name = dma_fence_signaled
-and then hit enter. The Event List will only show dma_fence_signaled events at that point and when you double click on them the graph view will move to show that event.
-    - Clicking "Clear Filter" will clear the event filter.
-    - Hover the mouse over the "Event Filter" text input to see a tooltip with more filter options and examples.
-
 * Click, hold, move to drag around the Events Graph
 * Hit the z key to zoom to 3ms wherever the mouse is, and hit z again to zoom back out.
    - for example, if you have the graph Length set to 60ms, you can zoom into a specific area at 3ms and then zoom back out to the 60ms view by hitting z twice.
