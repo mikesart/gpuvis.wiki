@@ -20,22 +20,22 @@ From ```TraceEvents::calculate_event_durations()``` in [gpuvis.cpp](https://gith
 
 #### amdgpu_cs_ioctl
 ```This event links a userspace submission with a kernel job.
-    Appears when a job is received from userspace.
-    Dictates the userspace PID for the whole unit of work.
-      (The process that owns the work executing on the gpu represented by the bar.)
-    Only event executed within the context of the userspace process.
+Appears when a job is received from userspace.
+Dictates the userspace PID for the whole unit of work.
+  (The process that owns the work executing on the gpu represented by the bar.)
+Only event executed within the context of the userspace process.
 ```
 
 #### amdgpu_sched_run_job
 ```
-    Links a job to a dma_fence object, the queue into the HW event.
-    Start of the bar in the gpu timeline;
-        either right now if no job is running, or when the currently running job finishes
+Links a job to a dma_fence object, the queue into the HW event.
+Start of the bar in the gpu timeline;
+  either right now if no job is running, or when the currently running job finishes
 ```
 
 #### *fence_signaled
 ```
-    Job completed: dictates the end of the bar
+Job completed: dictates the end of the bar
 ```
 
 #### Example
@@ -60,48 +60,48 @@ From ```TraceEvents::calculate_event_durations()``` in [gpuvis.cpp](https://gith
 
 ### Linux scheduler events
 ```
-    sched_switch (scheduler context-switch)
-      prev_comm: thread_1
-      prev_pid: 1154
-      prev_state: [0|1|64] TASK_RUNNING:0, TASK_INTERRUPTABLE:1, TASK_UNINTERRUPTIBLE:2, TASK_DEAD:64, etc.
-      next_comm: swapper/2
-      next_pid: 0
+sched_switch (scheduler context-switch)
+  prev_comm: thread_1
+  prev_pid: 1154
+  prev_state: [0|1|64] TASK_RUNNING:0, TASK_INTERRUPTABLE:1, TASK_UNINTERRUPTIBLE:2, TASK_DEAD:64, etc.
+  next_comm: swapper/2
+  next_pid: 0
 ```
 ```
-    sched_wakeup / sched_wakeup_new (tracepoint called when task is actually woken)
-      pid: 1144
-      success: 1
-      target_cpu: 4
+sched_wakeup / sched_wakeup_new (tracepoint called when task is actually woken)
+  pid: 1144
+  success: 1
+  target_cpu: 4
 ```
 ```
-    sched_migrate_task (task migrated to new cpu)
-      com: rcu_sched
-      pid: 8
-      orig_cpu: 1
-      dest_cpu: 4
+sched_migrate_task (task migrated to new cpu)
+  com: rcu_sched
+  pid: 8
+  orig_cpu: 1
+  dest_cpu: 4
 ```
 ```
-    sched_process_exec (exec)
-      filename: /home/mikesart/dev/amdgpu/pthreads
-      pid: 1152
-      old_pid: 1152
+sched_process_exec (exec)
+  filename: /home/mikesart/dev/amdgpu/pthreads
+  pid: 1152
+  old_pid: 1152
 ```
 ```
-    sched_process_fork (do_fork)
-      parent_comm: thread_main
-      parent_pid: 1152
-      child_comm: thread_main
-      child_pid: 1154
+sched_process_fork (do_fork)
+  parent_comm: thread_main
+  parent_pid: 1152
+  child_comm: thread_main
+  child_pid: 1154
 ```
 ```
-    sched_process_exit (task exiting)
-      Comm: thread_1-1154
-      comm: thread_1
-      pid: 1154
+sched_process_exit (task exiting)
+  Comm: thread_1-1154
+  comm: thread_1
+  pid: 1154
 ```
 ```
-    sched_wait_task (waiting on task to unschedule)
+sched_wait_task (waiting on task to unschedule)
 ```
 ```
-    sched_process_wait (waiting task)
+sched_process_wait (waiting task)
 ```
