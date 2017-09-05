@@ -17,7 +17,7 @@ trace-cmd record -i \
     -e "amdgpu:amdgpu_sched_run_job" \
     -e "amdgpu:amdgpu_ttm_bo_move" \
     -e "*fence:*fence_signaled"  \
-    sleep 4
+    sleep 2
 ```
 _Note: amdgpu events require Linux kernel v4.12+_
 
