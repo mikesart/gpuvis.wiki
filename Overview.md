@@ -1,6 +1,6 @@
 Gpuvis is a Linux GPU profiler similar to [GPUView](https://graphics.stanford.edu/~mdfisher/GPUView.html) on Windows. It is designed to work with [[trace-cmd]] captures and help track down Linux gpu and application performance issues.
 
-Gpuvis normally displays two panes: graph and the events list. On the graph, you can:
+Gpuvis normally displays two panes: ```Events Graph``` and ```Events List```. On the graph, you can:
 * click+move to pan
 * ctrl+click for selected time
 * shift+click to zoom selected region
