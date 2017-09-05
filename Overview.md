@@ -45,3 +45,7 @@ From linux/sched.h:
 ```
 
 Gpuvis will show vertical lines for vblank events if you capture ```"drm:drm_vblank_event"```, and calculate vblank queued duration if you also capture ```"drm:drm_vblank_event_queued"``` events.
+
+#### Event filtering
+
+[[/images/gpuvis_filter.jpg]]
