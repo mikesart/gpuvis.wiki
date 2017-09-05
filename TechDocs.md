@@ -7,10 +7,15 @@ AMD GPU Events added to Linux Kernel v4.12 which gpuvis uses to create the gpu t
 Hovering the mouse over a "HW Execution" block in "gfx hw" will highlight the corresponding section in the "gfx" row and vice versa with a tooltip for details on event IDs, time, and duration.
 
 ### AMD GPU Events
+From ```TraceEvents::calculate_event_durations()``` in [gpuvis.cpp](https://github.com/mikesart/gpuvis/blob/master/src/gpuvis.cpp)
 ```
-amdgpu_cs_ioctl  amdgpu_sched_run_job   |   fence_signaled
-      |-----------------|---------------|--------|
-      |user-->          |hwqueue-->     |hw->    |
+ amdgpu_cs_ioctl   amdgpu_sched_run_job   fence_signaled
+       |-----------------|---------------------|
+       |user-->          |hw-->                |
+                                               |
+          amdgpu_cs_ioctl  amdgpu_sched_run_job|   fence_signaled
+                |-----------------|------------|--------|
+                |user-->          |hwqueue-->  |hw->    |  
 ```
 
 #### amdgpu_cs_ioctl
