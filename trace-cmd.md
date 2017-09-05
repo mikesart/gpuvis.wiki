@@ -48,5 +48,5 @@ Patches for tgid information will be submitted after above patches are accepted.
 #### Thread group information in ```Info for 'trace.dat'``` (Under Options Menu)
 [[/images/gpuvis_tgid_info.jpg]]
 
-#### Hiding all rows for a tgid process
+#### Context Menu Item for hiding all rows for a tgid process
 [[/images/gpuvis_tgid_hide.jpg]]
