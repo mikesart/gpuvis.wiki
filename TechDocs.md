@@ -2,6 +2,11 @@ AMD GPU Events added to Linux Kernel v4.12 which gpuvis uses to create the gpu t
 
 [[/images/gpuvis_gfx.jpg]]
 
+"gfx" row shows the "SW queue", "HW queue", and "HW Execution" durations. "gfx hw" row shows "HW Execution" sections.
+
+Hovering the mouse over a "HW Execution" block in "gfx hw" will highlight the corresponding section in the "gfx" row and vice versa with a tooltip for details on event IDs, time, and duration.
+
+#### AMD GPU Events
 ```
 amdgpu_cs_ioctl  amdgpu_sched_run_job   |   fence_signaled
       |-----------------|---------------|--------|
