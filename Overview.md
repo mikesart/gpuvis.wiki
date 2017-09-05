@@ -1,6 +1,6 @@
 Gpuvis is a Linux GPU profiler similar to [GPUView](https://graphics.stanford.edu/~mdfisher/GPUView.html) on Windows. It is designed to work with [[trace-cmd]] captures and help track down Linux gpu and application performance issues.
 
-Gpuvis normally displays two panes: graph and the events list. On the graph, you can click+move to pan, shift+click to zoom selected region, mousewheel to zoom in/out, create plots from ftrace marker events, and use custom filters to view specific events, create new graph rows, or "graph markers" to highlight and inspect trace areas like vblank sections.
+Gpuvis normally displays two panes: graph and the events list. On the graph, you can click+move to pan, ctrl+click for selected time, shift+click to zoom selected region, mousewheel to zoom in/out, create plots from ftrace marker events, and use custom filters to view specific events, create new graph rows, or "graph markers" to highlight and inspect trace areas like vblank sections.
 
 Right clicking on the graph, graph event, graph rows, and rows in the event list brings up several options to set markers, save locations, show/move/hide/add graph rows, hide vblank events, filter events based on event values.
 
