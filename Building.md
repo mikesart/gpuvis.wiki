@@ -4,14 +4,16 @@
 * Linux requires GTK3 (if you want open trace dialog)
 
 ### Building on Linux
-* Built binaries placed in ```_release``` or ```_debug``` directories
-* Build release version using Makefile  
+* Using make
+  * Build release version using Makefile  
 ```make```
-* Build debug with address sanitizer and open dialog disabled  
+  * Build debug with address sanitizer and open dialog disabled  
 ```USE_GTK3=0 ASAN=0 CFG=debug make```
-* Build release using cmake  
+  * Binaries placed in ```_release``` / ```_debug``` directories
+* Using cmake
+  * Build release  
 ```mkdir build && cd build && cmake -DCMAKE_BUILD_TYPE=Release .. && make```
-* Build debug using cmake  
+  * Build debug  
 ```mkdir build && cd build && cmake -DCMAKE_BUILD_TYPE=Debug .. && make```
 
 ### Building on Windows
