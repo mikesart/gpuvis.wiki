@@ -9,6 +9,8 @@
 ```make```
   * Build debug with address sanitizer and open dialog disabled  
 ```USE_GTK3=0 ASAN=0 CFG=debug make```
+  * Verbose release build with clang  
+```VERBOSE=1 CC=clang CXX=clang++ make```
   * Binaries placed in ```_release``` / ```_debug``` directories
 * Using cmake
   * Build release  
