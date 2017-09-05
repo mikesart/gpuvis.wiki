@@ -1,6 +1,9 @@
 #### Start gpuvis with sample trace file
 ```gpuvis traces/amdgpu_trace.zip```
 
+#### Key bindings
+* Hitting F1 or selecting Options / GpuVis Help shows a window with hotkeys
+
 #### Trace information
 * Click ```Options``` menu and select ```Info for 'amdgpu.dat'```
 * Graph Row Info shows graph rows and number of events
@@ -31,18 +34,18 @@
 
 There are four fairly advanced features which are pretty powerful but might take a little bit to understand.
 
-```
-1. You can create new rows using filters. Right click on graph, choose "Add New Graph Row...".
-    - Make sure you've cleared any Event Filters you've got and do this:
-    - In Row Name, type vblanks and in Row Filter type "$name = drm_vblank_event && $crtc = 1
+#### Create new graph rows using filters
+* Clear Event Filters by clicking on "Clear Filter" button
+* Right click on graph, choose "Add New Graph Row..."
+* In Row Name, type ```vblanks``` and in Row Filter type ```$name = drm_vblank_event && $crtc = 1```
 
-2. You can set the time scale on specific rows and use them to find your way around the trace.
-    - Right click on your vblanks row, and ctrl+click on the "Zoom row 'vblanks' out: 1.00x" slider
-    - Type in 20, hit enter
-    - The vblanks row label should show up as "vblanks (20.0x)" now.
-    - The white rounded edged rectangle in the middle of the vblanks row is where the graph is currently.
-    - You can double click outside that rectangle to move the graph row to that location.
-    - The tooltip will show you the time for the graph and the vblanks graph row when you hover it over the vblanks row.
+#### Scale graph row time scale out (for trace navigation)
+* Right click on your vblanks row, and ctrl+click on the ```Zoom row 'vblanks' out: 1.00x``` slider
+* Type in 20, hit enter
+* vblanks row label should show up as "vblanks (20.0x)" now
+* The white rounded edged rectangle in the middle of the vblanks row is where the graph is currently
+* You can double click outside that rectangle to move the graph row to that location
+* The tooltip will show you the time for the graph and the vblanks graph row when you hover it over the vblanks row
 
 3. Frame Markers allow you to focus on specific frames that are defined using filters.
     - A simple frame marker is to use vblanks. Ie:
@@ -58,9 +61,6 @@ There are four fairly advanced features which are pretty powerful but might take
         - Left Frame Marker: $buf =~ "[Compositor] Before wait query"
         - Right Frame Marker: $buf =~ "[Compositor] After wait query"
     - Your Frame Markers are the areas between the "Before wait query" and the "After wait query" print events.
-
-* Hitting F1 or selecting Options / GpuVis Help shows a window with all the hotkeys.
-
 
 Couple things to try with this trace:
 
@@ -98,4 +98,3 @@ Right click on one of those in the event list and there should be ~ this
 item in the menu:
 
 "Create Plot for amdgpu_cs_ioctl duration..."
-```
