@@ -35,11 +35,10 @@ amdgpu_cs_ioctl  amdgpu_sched_run_job   |   fence_signaled
 
 #### Notes
 * amdgpu_cs_ioctl and amdgpu_sched_run_job have a common job handle
-* We want to match timeline, context, seqno in the events.
+* We want to match timeline, context, seqno in the events
 * There are separate timelines for each gpu engine
 * There are two dma timelines (one per engine)
-* And 8 compute timelines (one per hw queue)
+* 8 compute timelines (one per hw queue)
 * They are all concurrently executed
 * Many apps will only have a gfx timeline
 * Expect to see traffic on some queues that was not directly initiated by an app as there is some work the kernel submits itself and that won't be linked to any cs_ioctl
-
