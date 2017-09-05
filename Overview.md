@@ -49,3 +49,4 @@ Gpuvis will show vertical lines for vblank events if you capture ```"drm:drm_vbl
 #### Event filtering
 
 [[/images/gpuvis_filter.jpg]]
+https://raw.githubusercontent.com/wiki/mikesart/gpuvis/images/gpuvis_filter.jpg
