@@ -1,4 +1,4 @@
-GPUVis uses AMD GPU Events added to Linux Kernel v4.12 to create the gpu timeline.
+GPUVis uses AMD GPU events added to Linux Kernel v4.12 to create the gpu timeline.
 
 [[/images/gpuvis_gfx.jpg]]
 
