@@ -48,7 +48,7 @@ From linux/sched.h:
   TASK_ZOMBIE (32): Finished but waiting for parent to call wait() to cleanup
 ```
 
-Gpuvis will show vertical lines for vblank events if you capture ```"drm:drm_vblank_event"```, and calculate vblank queued duration if you also capture ```"drm:drm_vblank_event_queued"``` events.
+Gpuvis shows vertical lines for vblank events if you capture ```"drm:drm_vblank_event"```, and calculate vblank queued duration if you also capture ```"drm:drm_vblank_event_queued"``` events. You can also show/hide vblanks for specific displays (crtc 0, crtc 1, etc).
 
 #### Event filtering
 
