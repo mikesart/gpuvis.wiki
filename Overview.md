@@ -8,15 +8,14 @@ Gpuvis normally displays two panes: ```Events Graph``` and ```Events List```. On
 * create plots from ftrace marker events
 * use custom filters to view specific events
 * create new graph rows
-* create "graph markers" to highlight and inspect trace areas like vblank sections
+* create "graph markers" to highlight and inspect trace areas like vblank sections, etc
 
 Right clicking on the graph, graph event, graph rows, and rows in the event list bring up context menus to:
 * set markers
 * save locations
 * show/move/hide/add graph rows
 * hide vblank events
-* filter events based on event values
-* etc
+* filter events based on event values, etc
 
 ![gpuvis](https://github.com/mikesart/gpuvis/blob/master/images/gpuvis.jpg)
 https://raw.githubusercontent.com/mikesart/gpuvis/master/images/gpuvis.jpg
