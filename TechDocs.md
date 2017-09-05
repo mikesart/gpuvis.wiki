@@ -63,7 +63,7 @@ Job completed: dictates the end of the bar
 sched_switch (scheduler context-switch)
   prev_comm: thread_1
   prev_pid: 1154
-  prev_state: [0|1|64] TASK_RUNNING:0, TASK_INTERRUPTABLE:1, TASK_UNINTERRUPTIBLE:2, TASK_DEAD:64, etc.
+  prev_state: TASK_RUNNING, TASK_INTERRUPTABLE, TASK_UNINTERRUPTIBLE, TASK_DEAD, etc.
   next_comm: swapper/2
   next_pid: 0
 ```
