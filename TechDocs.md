@@ -1,5 +1,7 @@
 AMD GPU Events added to Linux Kernel v4.12 which gpuvis uses to create the gpu timeline.
 
+[[/images/gpuvis_gfx.jpg]]
+
 ```
 amdgpu_cs_ioctl  amdgpu_sched_run_job   |   fence_signaled
       |-----------------|---------------|--------|
