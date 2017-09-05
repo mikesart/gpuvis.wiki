@@ -10,7 +10,7 @@ Gpuvis normally displays two panes: ```Events Graph``` and ```Events List```. On
 * create new graph rows
 * create "graph markers" to highlight and inspect trace areas like vblank sections
 
-Right clicking on the graph, graph event, graph rows, and rows in the event list brings up several options to:
+Right clicking on the graph, graph event, graph rows, and rows in the event list bring up context menus to:
 * set markers
 * save locations
 * show/move/hide/add graph rows
