@@ -34,7 +34,7 @@ _Note: amdgpu events require Linux kernel v4.12+_
 Several of the trace-cmd changes have been submitted upstream (waiting for merge):  
 [[https://www.mail-archive.com/linux-kernel@vger.kernel.org/msg1467935.html]]
 
-Patches for tgid information will be submitted after above patches are accepted. Specifically, these add tgid information to the trace file:
+Patches for tgid information will be submitted after above patches are accepted. Specifically, these commits add tgid information to the trace file:
 ```
 * Add tgid support to trace record and report
 * Read tgid info from procfs if saved_tgids file not found
