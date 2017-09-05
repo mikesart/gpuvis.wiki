@@ -14,7 +14,7 @@ Capturing ```"sched:sched_switch"``` events allows gpuvis to graph task states:
 
 [[/images/gpuvis_sched_switch.jpg]]
 
-In the above image, our mouse is hovering over the selected purple rectangle which is in the TASK_INTERRUPTIBLE state. Green sections are TASK_RUNNING.
+In the above image, our mouse is hovering over the selected purple rectangle which is in the TASK_INTERRUPTIBLE state for 4.8ms. Green sections are TASK_RUNNING.
 ```
 From linux/sched.h:
   TASK_RUNNING (0): On the run queue
