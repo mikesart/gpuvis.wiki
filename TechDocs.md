@@ -33,6 +33,16 @@ amdgpu_cs_ioctl  amdgpu_sched_run_job   |   fence_signaled
     Job completed: dictates the end of the bar
 ```
 
+#### Example
+````
+  ; userspace submission
+    SkinningApp-2837 475.1688: amdgpu_cs_ioctl:      sched_job=185904, timeline=gfx, context=249, seqno=91446, ring_name=ffff94d7a00d4694, num_ibs=3
+  ; gpu starting job
+            gfx-477  475.1689: amdgpu_sched_run_job: sched_job=185904, timeline=gfx, context=249, seqno=91446, ring_name=ffff94d7a00d4694, num_ibs=3
+  ; job completed
+         <idle>-0    475.1690: fence_signaled:       driver=amd_sched timeline=gfx context=249 seqno=91446
+````
+
 #### Notes
 * amdgpu_cs_ioctl and amdgpu_sched_run_job have a common job handle
 * We want to match timeline, context, seqno in the events
