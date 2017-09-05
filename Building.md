@@ -1,7 +1,7 @@
 ### Requirements ###
 * [SDL2](https://www.libsdl.org/download-2.0.php) w/ OpenGL
 * Linux requires Freetype
-* Linux requires GTK3 (if you want open dialog)
+* Linux requires GTK3 (if you want open trace dialog)
 
 ### Building on Linux
 * Built binaries placed in ```_release``` or ```_debug``` directories
