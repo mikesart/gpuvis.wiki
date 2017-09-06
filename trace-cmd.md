@@ -1,8 +1,7 @@
 #### Capturing traces
-Example trace-cmd command to capture a trace.dat file with amdgpu gpu information:
+Example trace-cmd command to capture a trace.dat file with amdgpu gpu and kernel sched information:
 ```
 trace-cmd record -i \
-    -p function \
     -e "sched:sched_switch" \
     -e "sched:sched_process_exec" \
     -e "sched:sched_process_fork" \
@@ -10,15 +9,16 @@ trace-cmd record -i \
     -e "amdgpu:amdgpu_vm_flush"  \
     -e "amdgpu:amdgpu_cs_ioctl"  \
     -e "amdgpu:amdgpu_sched_run_job"  \
+    -e "*fence:*fence_signaled"  \
     -e "drm:drm_vblank_event"  \
     -e "drm:drm_vblank_event_queued"  \
-    -e "amdgpu:amdgpu_vm_flush" \
-    -e "amdgpu:amdgpu_cs_ioctl" \
-    -e "amdgpu:amdgpu_sched_run_job" \
-    -e "amdgpu:amdgpu_ttm_bo_move" \
-    -e "*fence:*fence_signaled"  \
-    sleep 2
+    sleep 4
 ```
+View trace.dat events with trace-cmd (and latency + tgid information):
+```
+trace-cmd report -l -g
+```
+
 _Note: amdgpu events require Linux kernel v4.12+_
 
 #### trace-cmd links
