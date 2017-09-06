@@ -25,6 +25,7 @@ _Note: amdgpu events require Linux kernel v4.12+_
 * [trace-cmd: A front-end for Ftrace](https://lwn.net/Articles/410200/)
 * [trace-cmd tips](http://elinux.org/Ftrace)
 * [trace-cmd tracing](https://burzalodowa.wordpress.com/2013/07/19/trace-cmd/)
+* [Brendan Gregg's Linux Performance overview](http://www.brendangregg.com/linuxperf.html) (Super useful)
 * upstream source: ```git://git.kernel.org/pub/scm/linux/kernel/git/rostedt/trace-cmd.git```
 * trace-cmd capture is integrated into steamvr. Enable GPU profiling then press F6 to capture and launch gpuvis.
 
