@@ -62,13 +62,11 @@ There are four fairly advanced features which are pretty powerful but might take
   * Right Frame Marker: ```$buf =~ "[Compositor] After wait query```
 * Your Frame Markers are the areas between the ```Before wait query``` and the ```After wait query``` print events.
 
-Some other things to try with this trace:
-
-* Hover over the gfx row and hit ```ctrl+shift+z```.
-* This will toggle the ```gfx``` row in the graph.
-* You can also do this by right clicking and saying ```Zoom row 'gfx'```
-* Also works on the print row, sdma row, etc.
-
+#### Zoom / expand gfx row
+* Hover over the gfx row and hit ```ctrl+shift+z```
+  * Or right click and select ```Zoom row 'gfx'```
+* This will toggle to showing only the ```gfx``` and ```gfx hw``` rows in the graph
+* Also works on the sdma, print rows, etc
 
 #### Plots
 
