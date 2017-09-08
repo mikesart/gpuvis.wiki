@@ -2,7 +2,7 @@
 ```gpuvis traces/amdgpu_trace.zip```
 
 #### Key bindings
-* Hitting F1 or selecting Options / GpuVis Help shows a window with hotkeys
+* Hitting F1 or selecting the ```Options / GpuVis Help``` menu item shows a window with hotkeys
 
 #### Trace information
 * Click ```Options``` menu and select ```Info for 'amdgpu.dat'```
