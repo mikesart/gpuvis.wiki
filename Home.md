@@ -7,6 +7,7 @@ Gpuvis is a Linux GPU profiler similar to [GPUView](https://graphics.stanford.ed
 - [[Capturing Traces (trace-cmd)|trace-cmd]]
 - Technical Documentation
   - [[AMDGpu | TechDocs AMDGpu]]
+  - [[Intel | TechDocs Intel]]
   - [[Linux Scheduler | TechDocs Linux Scheduler]]
 
 ![gpuvis](https://github.com/mikesart/gpuvis/blob/master/images/gpuvis.jpg)
