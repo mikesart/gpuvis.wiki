@@ -34,7 +34,7 @@ parse i915_gem_request_wait_end
     reqwait[ key ].end = s
 ```
 
-#### blah
+#### i915_gem_request_*
 **queue**: Submit to execute. Requests waiting on fences and dependencies before they are runnable.  
 ```db[ key ].submit-delay = submit[ key ] - queue[ key ]```
 
