@@ -33,3 +33,73 @@ parse i915_gem_request_wait_end
   if ( key in reqwait )
     reqwait[ key ].end = s
 ```
+
+#### blah
+**queue**: Submit to execute. Requests waiting on fences and dependencies before they are runnable.  
+```db[ key ].submit-delay = submit[ key ] - queue[ key ]```
+
+```
+ready: execute to start
+  grey = runnable requests waiting for a slot on GPU
+  req[ key ].execute-delay = req[ start ] - submit[ key ]
+
+execute: start to user interrupt
+  requests executing on the GPU
+  db[ key ].duration = db[ key ].notify - db[ key ].start
+
+ctxsave: user interrupt to context complete
+  db[key].context-complete-delay = db[key].end - db[key].notify
+```
+```
+i915_gem_request_add
+  key = db_key( ring, ctx, seqno )
+  queue[ key ] = s
+
+i915_gem_request_submit
+  key = db_key( ring, ctx, seqno )
+  // submit[ key ] must not exist
+  // queue[ key ] must exist
+  submit[ key ] = s
+
+parse i915_gem_request_in
+  key = db_key( ring, ctx, seqno )
+  // db[ key ] must not exist
+  // queue[ key ] must exist
+  // submit[ key ] must exist
+  req[ start ] = s
+  req[ ring ] = ring
+  req[ seqno ] = seqno
+  req[ ctx ] = ctx
+  req[ name ] = "ctx / seqno"
+  req[ global ] = global_seqno
+  req[ port ] = port
+  req[ queue ] = queue[ key ]
+  req[ submit-delay ] = submit[ key ] - queue[ key ]
+  req[ execute-delay ] = req[ start ] - submit[ key ]
+  db[ key ] = req
+
+parse i915_gem_request_out
+  gkey = global_key( ring, global_seqno )
+  key = db_key( ring, ctx, seqno )
+
+  // db[ key ] must exist
+  // db[ key ].start must exist
+  // db[ key ].end must not exist
+
+  db[ key ].end = s
+
+  if gkey in notify
+    db[ key ].notify = notify[ gkey ]
+  else
+    // No notify so far. Maybe it will arrive later which
+    // will be handled in the sanitation loop below.
+    db[ key ].notify = db[ key ].end
+    db[ key ].no-notify = 1
+
+  db[ key ].duration = db[ key ].notify - db[ key ].start
+  db[ key ].context-complete-delay = db[ key ].end - db[ key ].notify
+
+parse intel_engine_notify
+  gkey = global_key( ring, seqno )
+  notify[ gkey ] = s
+```
