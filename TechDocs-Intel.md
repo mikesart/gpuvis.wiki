@@ -26,8 +26,7 @@ i915_gem_request_wait_begin:
   key = db_key( ring, ctx, seqno )
   if !(key in reqwait)
     reqwait[ key ].start = s
-```
-```
+
 parse i915_gem_request_wait_end
   key = db_key( ring, ctx, seqno )
   if ( key in reqwait )
@@ -51,23 +50,19 @@ i915_gem_request_add
 
 i915_gem_request_submit
   key = db_key( ring, ctx, seqno )
+
   // submit[ key ] must not exist
   // queue[ key ] must exist
   submit[ key ] = s
 
 parse i915_gem_request_in
   key = db_key( ring, ctx, seqno )
+
   // db[ key ] must not exist
   // queue[ key ] must exist
   // submit[ key ] must exist
   req[ start ] = s
-  req[ ring ] = ring
-  req[ seqno ] = seqno
-  req[ ctx ] = ctx
   req[ name ] = "ctx / seqno"
-  req[ global ] = global_seqno
-  req[ port ] = port
-  req[ queue ] = queue[ key ]
   req[ submit-delay ] = submit[ key ] - queue[ key ]
   req[ execute-delay ] = req[ start ] - submit[ key ]
   db[ key ] = req
@@ -79,7 +74,6 @@ parse i915_gem_request_out
   // db[ key ] must exist
   // db[ key ].start must exist
   // db[ key ].end must not exist
-
   db[ key ].end = s
 
   if gkey in notify
