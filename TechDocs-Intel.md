@@ -46,20 +46,18 @@ https://raw.githubusercontent.com/wiki/mikesart/gpuvis/images/i915_diagram.jpg
   ```db[key].context-complete-delay = db[key].end - db[key].notify```
 
 ```
-i915_gem_request_add
+i915_gem_request_add:
   key = db_key( ring, ctx, seqno )
   queue[ key ] = s
 
-i915_gem_request_submit
+i915_gem_request_submit:
   key = db_key( ring, ctx, seqno )
-
   // submit[ key ] must not exist
   // queue[ key ] must exist
   submit[ key ] = s
 
-parse i915_gem_request_in
+i915_gem_request_in:
   key = db_key( ring, ctx, seqno )
-
   // db[ key ] must not exist
   // queue[ key ] must exist
   // submit[ key ] must exist
@@ -69,7 +67,7 @@ parse i915_gem_request_in
   req[ execute-delay ] = req[ start ] - submit[ key ]
   db[ key ] = req
 
-parse i915_gem_request_out
+i915_gem_request_out:
   gkey = global_key( ring, global_seqno )
   key = db_key( ring, ctx, seqno )
 
@@ -82,14 +80,14 @@ parse i915_gem_request_out
     db[ key ].notify = notify[ gkey ]
   else
     // No notify so far. Maybe it will arrive later which
-    // will be handled in the sanitation loop below.
+    // will be handled in the sanitation loop.
     db[ key ].notify = db[ key ].end
     db[ key ].no-notify = 1
 
   db[ key ].duration = db[ key ].notify - db[ key ].start
   db[ key ].context-complete-delay = db[ key ].end - db[ key ].notify
 
-parse intel_engine_notify
+intel_engine_notify:
   gkey = global_key( ring, seqno )
   notify[ gkey ] = s
 ```
