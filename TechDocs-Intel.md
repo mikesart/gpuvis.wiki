@@ -34,6 +34,8 @@ parse i915_gem_request_wait_end
 ```
 
 #### i915_gem_request_*
+[[/images/i915_diagram.jpg]]
+https://raw.githubusercontent.com/wiki/mikesart/gpuvis/images/i915_diagram.jpg
 * **queue**: Submit to execute. Requests waiting on fences and dependencies before they are runnable.  
   ```db[ key ].submit-delay = submit[ key ] - queue[ key ]```
 * **ready**: Execute to start.  Runnable requests waiting for a slot on GPU.  
