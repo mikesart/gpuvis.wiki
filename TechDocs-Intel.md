@@ -19,3 +19,16 @@
 * i915_gem_request_wait_end    ```"ring=%u, ctx=%u, seqno=%u, global=%u"```
 
 **Bold events** require the CONFIG_DRM_I915_LOW_LEVEL_TRACEPOINTS Kconfig option to be enabled.
+
+#### i915_gem_request_wait_*
+```
+i915_gem_request_wait_begin:
+  key = db_key( ring, ctx, seqno )
+  if !(key in reqwait)
+    reqwait[ key ].start = s
+
+parse i915_gem_request_wait_end
+  key = db_key( ring, ctx, seqno )
+  if ( key in reqwait )
+    reqwait[ key ].end = s
+```
