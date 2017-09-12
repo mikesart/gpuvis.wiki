@@ -18,4 +18,4 @@
 * i915_gem_request_wait_begin  ```"dev=%u, ring=%u, ctx=%u, seqno=%u, global=%u, blocking=%u, flags=0x%x"```
 * i915_gem_request_wait_end    ```"ring=%u, ctx=%u, seqno=%u, global=%u"```
 
-Bold events require the CONFIG_DRM_I915_LOW_LEVEL_TRACEPOINTS Kconfig option to be enabled.
+**Bold events** require the CONFIG_DRM_I915_LOW_LEVEL_TRACEPOINTS Kconfig option to be enabled.
