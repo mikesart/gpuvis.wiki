@@ -35,21 +35,15 @@ parse i915_gem_request_wait_end
 ```
 
 #### i915_gem_request_*
-**queue**: Submit to execute. Requests waiting on fences and dependencies before they are runnable.  
-```db[ key ].submit-delay = submit[ key ] - queue[ key ]```
+* **queue**: Submit to execute. Requests waiting on fences and dependencies before they are runnable.  
+  ```db[ key ].submit-delay = submit[ key ] - queue[ key ]```
+* **ready**: Execute to start.  Runnable requests waiting for a slot on GPU.  
+  ```req[ key ].execute-delay = req[ start ] - submit[ key ]```
+* **execute**: Start to user interrupt. Requests executing on the GPU.  
+  ```db[ key ].duration = db[ key ].notify - db[ key ].start```
+* **ctxsave**: User interrupt to context complete.  
+  ```db[key].context-complete-delay = db[key].end - db[key].notify```
 
-```
-ready: execute to start
-  grey = runnable requests waiting for a slot on GPU
-  req[ key ].execute-delay = req[ start ] - submit[ key ]
-
-execute: start to user interrupt
-  requests executing on the GPU
-  db[ key ].duration = db[ key ].notify - db[ key ].start
-
-ctxsave: user interrupt to context complete
-  db[key].context-complete-delay = db[key].end - db[key].notify
-```
 ```
 i915_gem_request_add
   key = db_key( ring, ctx, seqno )
