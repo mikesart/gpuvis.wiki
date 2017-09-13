@@ -1,5 +1,16 @@
 ### Intel GPU Events
 
+#### Supporting Intel GPU tracing in gpuvis
+https://lists.freedesktop.org/archives/intel-gfx/2017-September/137622.html
+```
+On Wed, Sep 6, 2017, at 03:09 AM, Chris Wilson wrote:
+> We already have those tracepoint equivs [to amdgpu] and a script to generate a
+> similar visualisation: intel-gpu-tools/scripts/trace.pl, but only
+> looking at the scheduling issue from the gpu pov. But it's really only a
+> dev toy atm, plugging the gap between userspace and the gpu has been on
+> the perennial wishlist.
+```
+
 #### Useful links
 * https://cgit.freedesktop.org/xorg/app/intel-gpu-tools/tree/scripts/trace.pl
 * https://lists.freedesktop.org/archives/intel-gfx/2017-January/118190.html
