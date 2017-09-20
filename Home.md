@@ -3,8 +3,9 @@ Gpuvis is a Linux GPU profiler similar to [GPUView](https://graphics.stanford.ed
 - [[Overview]]
 - [[Building]]
 - [[Running]]
-- [[Features]]
 - [[Capturing Traces (trace-cmd)|trace-cmd]]
+- [[Features]]
+  - [[Frame Markers]]
 - Technical Documentation
   - [[AMDGpu | TechDocs AMDGpu]]
   - [[Intel | TechDocs Intel]]
