@@ -1,6 +1,6 @@
 Gpuvis is a Linux GPU profiler similar to [GPUView](https://graphics.stanford.edu/~mdfisher/GPUView.html) on Windows. It is designed to work with [[trace-cmd]] captures and help track down Linux gpu and application performance issues.
 
-Pierre-Loup from Valve Software did a brief talk about Gpuvis at XDC 2017:
+Pierre-Loup from Valve Software did a brief talk + demo on Gpuvis at XDC 2017:
 
 https://youtu.be/g5T5wSCXkH4?t=29428
 
