@@ -2,6 +2,7 @@
 * [[Views]]
 * [[Frame Markers]]
 * [[Print Durations]]
+* [[Pinned Tooltips]]
 * [Key bindings](#key-bindings)
 * [Trace information](#trace-information)
 * [Event filters](#event-filters)
