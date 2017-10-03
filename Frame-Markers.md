@@ -1,6 +1,6 @@
 #### Frame Markers
-* Focus on specific frames that are defined using filters
 * [XDC 2017 Talk](https://youtu.be/g5T5wSCXkH4?t=29915)
+* Focus on specific frames that are defined using filters
 * A simple frame marker is to use vblanks. Ie:
   * Right click on graph, select ```Edit Frame Markers...```, click on ```$name = drm_vblank_event && $crtc = 1```
   * Hit Check Filters and it should show you information about vblank 1. Ie:
