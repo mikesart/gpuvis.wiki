@@ -1,4 +1,5 @@
 #### Links
+* [[Views]]
 * [[Frame Markers]]
 * [[Print Durations]]
 * [Key bindings](#key-bindings)
