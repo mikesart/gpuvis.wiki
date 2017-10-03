@@ -1,3 +1,9 @@
+#### Links
+* [Key bindings](#key-bindings)
+* [Trace information](#trace-information)
+* [Event filters](#event-filters)
+* [Plots](#plots)
+
 #### Start gpuvis with sample trace file
 ```gpuvis traces/amdgpu_trace.zip```
 
