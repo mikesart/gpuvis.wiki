@@ -61,6 +61,7 @@ There are four fairly advanced features which are pretty powerful but might take
 
 #### Plots
 
+* https://www.youtube.com/watch?v=g5T5wSCXkH4&feature=youtu.be&t=29845
 * Right click on one of the ```[Compositor] TimeSinceLastVsync: #.###``` events
 * You can find these events by looking at the print graph row, or typing ```$buf =~ TimeSinceLastVsync``` in the "Event Filter"
 * Select the ```Create Plot for ...``` menu item
