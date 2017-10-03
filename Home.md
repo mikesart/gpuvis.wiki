@@ -6,6 +6,7 @@ Gpuvis is a Linux GPU profiler similar to [GPUView](https://graphics.stanford.ed
 - [[Running]]
 - [[Capturing Traces (trace-cmd)|trace-cmd]]
 - [[Features]]
+  - [[Views]]
   - [[Frame Markers]]
   - [[Print Durations]]
   - [Key bindings](https://github.com/mikesart/gpuvis/wiki/Features#key-bindings)
