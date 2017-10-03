@@ -1,4 +1,6 @@
 #### Links
+* [[Frame Markers]]
+* [[Print Durations]]
 * [Key bindings](#key-bindings)
 * [Trace information](#trace-information)
 * [Event filters](#event-filters)
