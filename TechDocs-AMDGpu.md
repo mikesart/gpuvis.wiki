@@ -1,3 +1,5 @@
+[XDC 2017 Talk](https://youtu.be/g5T5wSCXkH4?t=30023)
+
 GPUVis uses AMD GPU events added to Linux Kernel v4.12 to create the gpu timeline.
 
 [[/images/gpuvis_gfx.jpg]]
