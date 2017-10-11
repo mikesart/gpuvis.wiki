@@ -1,17 +1,28 @@
 #### Capturing traces
-Example trace-cmd command to capture a trace.dat file with amdgpu gpu and kernel sched information:
+Example trace-cmd command to capture a trace.dat file with amdgpu gpu and kernel sched information.  
+```NOTE: the i915_gem_request_submit, i915_gem_request_in, i915_gem_request_out tracepoints require the CONFIG_DRM_I915_LOW_LEVEL_TRACEPOINTS Kconfig option to be enabled.```
 ```
 trace-cmd record -i \
     -e "sched:sched_switch" \
     -e "sched:sched_process_exec" \
     -e "sched:sched_process_fork" \
     -e "sched:sched_process_exit" \
-    -e "amdgpu:amdgpu_vm_flush"  \
-    -e "amdgpu:amdgpu_cs_ioctl"  \
-    -e "amdgpu:amdgpu_sched_run_job"  \
-    -e "*fence:*fence_signaled"  \
-    -e "drm:drm_vblank_event"  \
-    -e "drm:drm_vblank_event_queued"  \
+    -e "amdgpu:amdgpu_vm_flush" \
+    -e "amdgpu:amdgpu_cs_ioctl" \
+    -e "amdgpu:amdgpu_sched_run_job" \
+    -e "*fence:*fence_signaled" \
+    -e "drm:drm_vblank_event" \
+    -e "drm:drm_vblank_event_queued" \
+    -e "i915:i915_flip_request" \
+    -e "i915:i915_flip_complete" \
+    -e "i915:intel_gpu_freq_change" \
+    -e "i915:i915_gem_request_add" \
+    -e "i915:i915_gem_request_submit" \
+    -e "i915:i915_gem_request_in" \
+    -e "i915:i915_gem_request_out" \
+    -e "i915:intel_engine_notify" \
+    -e "i915:i915_gem_request_wait_begin" \
+    -e "i915:i915_gem_request_wait_end" \
     sleep 4
 ```
 View trace.dat events with trace-cmd (and latency + tgid information):
