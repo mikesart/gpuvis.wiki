@@ -1,5 +1,24 @@
 #### Capturing traces
-Example trace-cmd command to capture a trace.dat file with amdgpu gpu and kernel sched information.  
+
+There are several scripts in the sample directory to help with tracing.
+
+* [trace-cmd-setup.sh](https://github.com/mikesart/gpuvis/blob/master/sample/trace-cmd-setup.sh) - Set up tracing directory and trace-cmd permissions. May require root.
+* [trace-cmd-start-tracing.sh](https://github.com/mikesart/gpuvis/blob/master/sample/trace-cmd-start-tracing.sh) - Start tracing into kernel ring buffer (2000kb per CPU)
+* [trace-cmd-status.sh](https://github.com/mikesart/gpuvis/blob/master/sample/trace-cmd-status.sh) - Check tracing status
+* [trace-cmd-capture.sh](https://github.com/mikesart/gpuvis/blob/master/sample/trace-cmd-capture.sh) - Capture trace snapshot for last few seconds, continue tracing
+* [trace-cmd-stop-tracing.sh](https://github.com/mikesart/gpuvis/blob/master/sample/trace-cmd-stop-tracing.sh) - Stop tracing
+
+#### To use above shell scripts
+1. Run ```trace-cmd-setup.sh```
+2. Run ```trace-cmd-start-tracing.sh```
+3. Launch app
+4. When interesting thing happens, run ```trace-cmd-capture.sh```
+5. Goto step 4 (until you run out of interesting events)
+6. Stop tracing with ```trace-cmd-stop.sh```
+7. Launch gpuvis on capture .dat trace files
+
+#### Example (directly using trace-cmd record)
+Trace-cmd command to capture a trace.dat file with amdgpu/i915 and kernel schedule information.  
 ```NOTE: the i915_gem_request_submit, i915_gem_request_in, i915_gem_request_out tracepoints require the CONFIG_DRM_I915_LOW_LEVEL_TRACEPOINTS Kconfig option to be enabled.```
 ```
 trace-cmd record -i \
