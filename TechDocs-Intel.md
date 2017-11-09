@@ -1,5 +1,8 @@
 ### Intel GPU Events
 
+[[/images/gpuvis_intel.jpg]]
+https://raw.githubusercontent.com/wiki/mikesart/gpuvis/images/gpuvis_intel.jpg
+
 #### Supporting Intel GPU tracing in gpuvis
 https://lists.freedesktop.org/archives/intel-gfx/2017-September/137622.html
 ```
