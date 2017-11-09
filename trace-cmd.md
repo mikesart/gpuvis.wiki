@@ -14,7 +14,7 @@ There are several scripts in the sample directory to help with tracing.
 3. Launch app
 4. When interesting thing happens, run ```trace-cmd-capture.sh```
 5. Goto step 4 (until you run out of interesting events)
-6. Stop tracing with ```trace-cmd-stop.sh```
+6. Stop tracing with ```trace-cmd-stop-tracing.sh```
 7. Launch gpuvis on capture .dat trace files
 
 #### Example directly using trace-cmd record
