@@ -17,6 +17,8 @@ There are several scripts in the sample directory to help with tracing.
 6. Stop tracing with ```trace-cmd-stop-tracing.sh```
 7. Launch gpuvis on capture .dat trace files
 
+On systems running Linux and having an Intel GPU, additional GPU generated data can also be [captured](https://github.com/mikesart/gpuvis/wiki/TechDocs-Intel#gpu-generated-countersevents).
+
 #### Example directly using trace-cmd record
 Trace-cmd command to capture a trace.dat file with amdgpu/i915 and kernel schedule information.  
 ```NOTE: the i915_gem_request_submit, i915_gem_request_in, i915_gem_request_out tracepoints require the CONFIG_DRM_I915_LOW_LEVEL_TRACEPOINTS Kconfig option to be enabled.```
