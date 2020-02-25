@@ -116,6 +116,8 @@ Some of this data can be captured along ftrace and displayed in Gpuvis.
 Prerequisite: 
 
 You'll need to install tools from [IGT](https://gitlab.freedesktop.org/drm/igt-gpu-tools).
+Once the IGT tools installed, you'll need to configure Gpuvis to use them.
+You can do so by giving the `-DUSE_I915_PERF=ON` option to cmake.
 
 Pick a metric set: 
 
@@ -222,7 +224,7 @@ The steps are pretty similar to the normal capture [ones](https://github.com/mik
 
 Here a preview of the additional UI bits added by the .i915-dat file, adding :
 * A new row in the timeline (top row i915-perf)
-* A new panel at the bottom showing performance counter values
+* A new panel at the bottom showing performance counter values for the last timeline item hovered on the i915-perf row
 
 [[/images/gpuvis_intel_perf.jpg]]
 https://raw.githubusercontent.com/wiki/mikesart/gpuvis/images/gpuvis_intel_perf.jpg
