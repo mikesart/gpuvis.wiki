@@ -209,8 +209,8 @@ RenderBasic (Render Metrics Basic Gen9):
 ```
 
 The steps are pretty similar to the normal capture [ones](https://github.com/mikesart/gpuvis/wiki/trace-cmd#to-use-above-shell-scripts) : 
-1. export USE_I915_PERF=1
-2. export I915_PERF_METRIC=RenderBasic (or any metric set name reported by ```i915-perf-recorder -m list```)
+1. ```export USE_I915_PERF=1```
+2. ```export I915_PERF_METRIC=RenderBasic``` (or any metric set name reported by ```i915-perf-recorder -m list```)
 3. Run ```trace-cmd-setup.sh```
 4. Run ```trace-cmd-start-tracing.sh```
 5. Launch app
