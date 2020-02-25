@@ -218,3 +218,11 @@ The steps are pretty similar to the normal capture [ones](https://github.com/mik
 7. Goto step 6 (until you run out of interesting events)
 8. Stop tracing with ```trace-cmd-stop-tracing.sh```
 9. Launch gpuvis on capture .dat and .i915-dat trace files
+
+
+Here a preview of the additional UI bits added by the .i915-dat file, adding :
+* A new row in the timeline (top row i915-perf)
+* A new panel at the bottom showing performance counter values
+
+[[/images/gpuvis_intel_perf.jpg]]
+https://raw.githubusercontent.com/wiki/mikesart/gpuvis/images/gpuvis_intel_perf.jpg
